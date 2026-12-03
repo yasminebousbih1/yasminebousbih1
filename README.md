@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Yasmine Bousbih 👋
 
-<!--
-**yasminebousbih1/yasminebousbih1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Second-year DSI student at ISET Bizerte, Tunisia.
 
-Here are some ideas to get you started:
+💻 Interested in Web Development and UI/UX Design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Technologies & Tools
+- HTML, CSS, JavaScript
+- Vue.js, Bootstrap
+- PHP, Python, Flask
+- MySQL, Oracle SQL
+- Java, C
+- Git & GitHub
+- Figma, Adobe XD
+
+### 📌 Projects
+- Kora-Studio – E-commerce website with Vue.js.
+- PetCare – Web platform developed with PHP and MySQL.
+- Cooking Chatbot – Chatbot developed with Python and Flask.
+- Travel Tunisia – Tourism website prototype designed with Adobe XD.
+- Virtual Café – Café website prototype designed with Figma.
+
+### 📫 Contact
+- Email: yasmine.bousbih1@gmail.com
+- GitHub: [@yasminebousbih1](https://github.com/yasminebousbih1)
